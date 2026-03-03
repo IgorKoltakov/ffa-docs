@@ -1,0 +1,109 @@
+/* ─── Fonts ─────────────────────────────────────────────────── */
+:root {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+code, kbd, pre, samp {
+  font-family: 'JetBrains Mono', 'Fira Code', monospace;
+}
+
+/* ─── CSS Custom Properties ─────────────────────────────────── */
+:root {
+  /* Brand */
+  --color-primary:        #6366f1; /* indigo-500 */
+  --color-primary-hover:  #4f46e5; /* indigo-600 */
+  --color-primary-soft:   #6366f11a;
+  --color-secondary:      #22d3ee; /* cyan-400 */
+  --color-secondary-soft: #22d3ee1a;
+
+  /* Light mode surface */
+  --color-bg:             #fafafa;
+  --color-bg-secondary:   #f4f4f5;
+  --color-bg-card:        #ffffff;
+  --color-border:         #e4e4e7;
+  --color-text:           #18181b;
+  --color-text-muted:     #71717a;
+
+  /* Code */
+  --color-code-bg:        #f4f4f5;
+  --color-code-border:    #e4e4e7;
+}
+
+.dark {
+  /* Dark mode surface */
+  --color-bg:             #0f0f17;
+  --color-bg-secondary:   #18181f;
+  --color-bg-card:        #1a1a24;
+  --color-border:         #27272f;
+  --color-text:           #fafafa;
+  --color-text-muted:     #a1a1aa;
+
+  /* Code */
+  --color-code-bg:        #1e1e2e;
+  --color-code-border:    #313244;
+}
+
+/* ─── Base ───────────────────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* ─── Gradient text utility ─────────────────────────────────── */
+.gradient-text {
+  background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ─── Gradient border utility (glow card) ───────────────────── */
+.glow-card {
+  position: relative;
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.glow-card:hover {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 24px var(--color-primary-soft);
+}
+
+/* ─── Scroll-reveal utility ─────────────────────────────────── */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ─── Code blocks ────────────────────────────────────────────── */
+.prose pre {
+  background: var(--color-code-bg) !important;
+  border: 1px solid var(--color-code-border);
+  border-radius: 10px;
+  overflow-x: auto;
+}
+
+/* ─── Scrollbar (webkit) ─────────────────────────────────────── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--color-border); border-radius: 99px; }
+::-webkit-scrollbar-thumb:hover { background: var(--color-primary); }

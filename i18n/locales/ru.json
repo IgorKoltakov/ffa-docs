@@ -1,0 +1,43 @@
+{
+  "nav": {
+    "guide": "Гайд",
+    "reference": "Справочник",
+    "changelog": "Changelog",
+    "donate": "Поддержать"
+  },
+  "search": {
+    "placeholder": "Поиск по документации...",
+    "shortcut": "Ctrl K",
+    "empty": "Ничего не найдено по запросу"
+  },
+  "theme": {
+    "toggle": "Переключить тему",
+    "light": "Светлая",
+    "dark": "Тёмная",
+    "system": "Системная"
+  },
+  "version": {
+    "label": "Версия"
+  },
+  "home": {
+    "hero_tagline": "Не жди бэкенд.",
+    "hero_sub": "Мгновенный mock REST API для фронтенд-разработчиков. Один конфиг, одна команда, полноценный CRUD.",
+    "get_started": "Начать",
+    "view_github": "GitHub",
+    "install_hint": "Или установи через npm",
+    "features_title": "Всё что нужно для быстрой работы",
+    "why_ffa": "Зачем ffa?"
+  },
+  "donate": {
+    "title": "Поддержи ffa",
+    "subtitle": "Если ffa экономит тебе время — поддержи проект",
+    "other_ways": "Другие способы помочь",
+    "star_github": "Поставить звезду на GitHub",
+    "share": "Рассказать друзьям",
+    "open_pr": "Открыть PR"
+  },
+  "footer": {
+    "tagline": "Мгновенный mock REST API для фронтенд-разработчиков.",
+    "copyright": "Лицензия ISC."
+  }
+}

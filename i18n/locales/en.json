@@ -1,0 +1,43 @@
+{
+  "nav": {
+    "guide": "Guide",
+    "reference": "Reference",
+    "changelog": "Changelog",
+    "donate": "Donate"
+  },
+  "search": {
+    "placeholder": "Search docs...",
+    "shortcut": "Ctrl K",
+    "empty": "No results for"
+  },
+  "theme": {
+    "toggle": "Toggle theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "version": {
+    "label": "Version"
+  },
+  "home": {
+    "hero_tagline": "Stop waiting for the backend.",
+    "hero_sub": "Instant mock REST API for frontend developers. One config file, one command, fully working CRUD.",
+    "get_started": "Get Started",
+    "view_github": "GitHub",
+    "install_hint": "Or install via npm",
+    "features_title": "Everything you need to move fast",
+    "why_ffa": "Why ffa?"
+  },
+  "donate": {
+    "title": "Support ffa",
+    "subtitle": "If ffa saves your time — consider supporting the project",
+    "other_ways": "Other ways to support",
+    "star_github": "Star on GitHub",
+    "share": "Tell your friends",
+    "open_pr": "Open a PR"
+  },
+  "footer": {
+    "tagline": "Instant mock REST API for frontend devs.",
+    "copyright": "Released under ISC License."
+  }
+}
