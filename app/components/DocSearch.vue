@@ -22,9 +22,9 @@
         </div>
 
         <ul v-if="results.length > 0" class="search-results">
-          <li v-for="result in results" :key="result._path" class="search-result-item">
+          <li v-for="result in results" :key="result.path" class="search-result-item">
             <NuxtLink
-              :to="localePath(result._path || '/')"
+              :to="localePath(result.path || '/')"
               class="search-result-link"
               @click="$emit('close')"
             >

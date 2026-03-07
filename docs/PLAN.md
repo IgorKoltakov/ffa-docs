@@ -367,16 +367,18 @@ ffa-docs/
 - [x] CtaBanner (секция призыва к действию)
 - [x] AppFooter (бренд + колонки навигации)
 
-### Этап 3 — Документация
-- [ ] Настроить `@nuxt/content` с версионированием
-- [ ] AppSidebar с навигацией
-- [ ] Написать контент в Markdown (все страницы Guide + Reference)
-- [ ] CodeBlock с подсветкой и копированием
-- [ ] Глобальный поиск (Ctrl+K)
+### Этап 3 — Документация ✅ ВЫПОЛНЕН
+- [x] Настроить `@nuxt/content` с версионированием
+- [x] AppSidebar с навигацией и active-state
+- [x] Написать контент в Markdown (6 Guide + 15 Reference страниц)
+- [x] CodeBlock с подсветкой и копированием (`app/components/ui/CodeBlock.vue`)
+- [x] Страница `[...slug].vue` с TOC, prev/next, active headings
+- [x] Prose CSS стили для рендеринга контента
+- [x] Глобальный поиск (Ctrl+K, DocSearch.vue)
 
 ### Этап 4 — Дополнительные страницы
-- [ ] /changelog — история версий
-- [ ] /donate — карточки платформ доната
+- [x] /changelog — история версий
+- [x] /donate — карточки платформ доната
 
 ### Этап 5 — Финальная полировка
 - [ ] Scroll-reveal анимации
